@@ -1,0 +1,16 @@
+body {
+  background: linear-gradient(135deg,#071126 0%, #0b1220 50%, #07172b 100%);
+}
+.card {
+  min-height: 160px;
+  transition: transform .35s ease;
+  cursor: pointer;
+}
+.card h2 {
+  background: linear-gradient(90deg,#fff,#c7d2fe);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.btn {
+  cursor: pointer;
+}
